@@ -1,0 +1,75 @@
+
+Array Deque:
+	Implementation of Deque: Double Ended Queue
+	Queue follows FIFO
+	Deque extends Queue interface
+	Faster compared to Stack, LinkedList
+	Not thread-safe
+	
+ArrayList:
+	ArrayList has Array data structure
+	Accessing the data is much faster
+	data aggregations or manipulation is slower compared to LinkedList
+	ArrayList : Resize-able
+	Insertion and removal at specific index positions
+	Order of Insertion is maintained
+	Allows Duplicates
+	
+Collections Class: 
+	Constructor is private
+	Methods are static
+	Accepts Comparator, Comparable
+	compare comparator overriden
+	compareTo comparable overriden
+	
+Generics:
+	//Function<T, R>
+	//Consumer<T>
+	//Supplier<T>
+	//Predicate<T>
+	
+HashMap:
+	Unordered and Unsorted
+	
+HashSet:
+	Unordered
+	Unique
+	
+HashTable:
+	Thread Safe
+	Unordered and Unsorted
+	
+LinkedHashMap:
+	Order of key insertion maintained
+	insertion and deletion is slow
+	extraction is faster
+	
+LinkedHashSet:
+	contains only unique values
+	order maintained
+	
+Priority Queue:
+	Sorted, double ended queue
+	
+Stack:
+	Extends the Vector class
+	Synchronized approach - thread-safe, poor in performance
+	Linear data structure LIFO
+	
+TreeMap:
+	Sorted using key
+	
+TreeSet:
+	Sorted using key, no duplicates
+	not thread safe, no null values
+	
+Vector:
+	thread-safe environment - low performance
+	dynamic array
+	implements List
+	
+Wildcard character:
+	? - unbound wildcard
+	Used to accept any type of object
+	Lower Bound restriction : ? super Field (field represents super class)
+	Upper Bound restriction : ? extends Field (field represents subclass)
