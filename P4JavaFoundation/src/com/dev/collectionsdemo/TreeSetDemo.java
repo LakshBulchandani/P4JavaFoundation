@@ -8,7 +8,7 @@ public class TreeSetDemo {
 	
 	public static void main(String[] args) {
 		TreeSet<Integer> tsInt = new TreeSet<>();
-		tsInt.add(100);
+		System.out.println(tsInt.add(100));
 		tsInt.add(200);
 		tsInt.add(300);
 		tsInt.add(100);

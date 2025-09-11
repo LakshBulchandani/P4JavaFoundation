@@ -1,0 +1,102 @@
+java servlets
+class resides in webserver
+accepts request from client
+process
+gives response back to client
+
+server acts as a controller
+MVC architecture 
+
+Model - DB
+View - Presentation, Client
+Controller - Business Logic
+
+
+Life Cycle
+init(ServletConfig sc) {}
+service(ServletReq ServletResponse res) {}
+destroy() {}
+
+implement Servlet - only xml config possible
+Generic Servlet - Basic servlet, protocol independent
+Http Servlet - works on Http protocol, doGet(), doPost()
+
+xml based configuration
+annotation based configuration
+
+src/main/resources db.properties
+
+create table
+create UI html file
+create dao class
+create servlet
+create db.properties
+
+configure servlet in web.xml
+map controller, welcome page
+
+RequestDispatcher.forward()
+	same web app on same server
+	
+HttpServletResponse.sendRedirect()
+	redirect the resp to the client browser
+	
+Transfer the control from one res to another
+
+Session Tracking Mechanism
+1. Cookies
+2. URL Rewriting
+3. Hidden Form Field
+4. Session
+
+JSP - Java Server Pages
+embedded with HTML
+extension of servlets
+easy to maintain
+
+Lifecycle of JSP
+page translation - every JSP page is translated to corresponding servlet
+page compilation - 
+class loading
+instantiation
+initialization
+service - request processing
+destroy
+
+JSP implicit objects - 
+page
+application
+session
+context
+config
+out
+request
+response
+exception
+
+scripting elements - 
+
+scriptlets - we can write java code inside scritpting elements <% %>
+expression tags - writes the output stream for response variables and methods <%= %>
+declaration tags - used to declare variables or methods <%! %>
+
+Directive elements - 
+JSP page - define attribute in jsp page - import, extends, session, erorPage, isErrorPage <%@ %>
+JSP include - includes the (static) content of any resource - at page translation
+JSP taglib
+
+
+JSP action tags
+	jsp:forward - Forwards the request and gives response to another resource
+	jsp:include - Includes dynamic content on another resource - at request time
+	jsp:useBean - Call bean object
+	setProperty - Set the value of property in bean object
+	getProperty - Get the value of property in bean object
+	
+	
+
+calculate simple interest, area of circle by using methods, jsp
+
+Java Standard Tag Library (JSTL)
+taglib
+

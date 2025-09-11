@@ -1,0 +1,55 @@
+Exceptions: Abnormal Termination of a program
+identify problem and write code to handle it
+
+default package is java.lang and its superclass is Object.
+lang -> object -> throwable -> Exception, Error
+excpetion can be checked (compile) or unchecked(IO), 
+errors are semantic or system
+
+Lambda Expressions:
+introduces new syntax for defining anonymous functions
+enable functional programming
+
+stream API - provides a new abstraction for processing sequence of elements -- bulk operations such as search, filter, add etc
+java.util.Stream
+provides the functional style operations - filtering, fetching, collecting the elements
+advantages - declare style, parallel processing, lazy evaluation, immutability, pipeline operations
+real time use cases - 
+BFSI - Banking, Finance, Security, Insurance
+eCommerce
+
+In java 8 features
+Predicate - boolean valued, 1 arg, test(T t)
+Consumer - Single Abstract Method
+Supplier - No Arg SAM
+
+Optional Class - Container Object which may or may not contain non-null value
+helps to avoid null checks
+isPresent() - checks if the value is present or not
+ifPresent() -
+orElse() - 
+
+cust 10
+cid
+cname
+tcost
+
+loc 8 / 5 matching
+lid
+lname
+cname
+
+sort with cid, lname
+sum of tcost
+match customer and location details
+group by cname first char, lname first char
+
+// find any String that contains letter 'i'
+		List<String> sList = Arrays.asList("United States","India","China","Russia","Japan","Brazil","Cuba","SouthAfrica","China");
+copy the list elements to set to avoid duplicates
+
+
+create a map in a class
+key - transaction type, value - amount
+example - credit, 5000
+create another class Predicate, and list out credit and debit transactions separately

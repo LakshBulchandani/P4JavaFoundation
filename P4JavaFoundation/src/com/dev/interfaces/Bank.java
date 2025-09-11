@@ -2,7 +2,7 @@ package com.dev.interfaces;
 
 public interface Bank {
 	int minBalance = 1000; //implicitly static and final
-	
+	abstract void method();
 	public void credit();
 	public void debit();
 	public void calculateInterest();

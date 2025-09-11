@@ -1,0 +1,18 @@
+Product
+	productId
+	productName
+	customerName
+	price
+	dateOfPurchase
+	Location
+	
+create table and perform all CRUD operations
+date object for dateOfPurchase
+6 digit random product id
+
+DAO - Data Access Object 
+pattern that provides abstract interface to DB
+calls the persistence layer
+provides DB Operations without exposing DB Details
+
+Employee class, fields, constructors, getter-setter, toString
